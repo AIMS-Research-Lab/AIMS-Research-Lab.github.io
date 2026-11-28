@@ -16,9 +16,8 @@
       "Indian Institute of Information Technology, Design and Manufacturing, IIITDM Kancheepuram, Chennai",
     ],
     links: [
-      { label: "Google Scholar", href: "#" },  // TODO: add real profile URLs
-      { label: "GitHub", href: "#" },
-      { label: "LinkedIn", href: "#" },
+      { label: "Google Scholar", href: "https://scholar.google.com/citations?user=FQIuiJoAAAAJ&hl=en" },
+      { label: "GitHub", href: "https://github.com/AIMS-Research-Lab" },
     ],
   };
 
@@ -129,7 +128,7 @@
           <div class="footer-top">
             <div class="footer-word">AIMS<br>Research Lab</div>
             <div class="footer-col"><h4>Explore</h4><ul>${nav}</ul></div>
-            <div class="footer-col"><h4>Visit</h4><ul>${SITE.address.map((a) => `<li>${a}</li>`).join("")}</ul></div>
+            <div class="footer-col footer-visit"><h4>Visit</h4><ul>${SITE.address.map((a) => `<li>${a}</li>`).join("")}</ul></div>
             <div class="footer-col"><h4>Connect</h4><ul><li><a href="mailto:${SITE.email}">${SITE.email}</a></li>${ext}</ul></div>
           </div>
           <div class="footer-bottom">
