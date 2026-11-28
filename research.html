@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research · AIMS Research Lab</title>
-  <meta name="description" content="Research at AIMS: learning with physical laws, learning solution spaces, architected matter and intelligent design loops.">
+  <meta name="description" content="Research at AIMS: physics-informed neural networks, data-driven surrogates, auxetic metamaterials, AI-driven inverse design, and foundation models, LLMs and AI agents for science and engineering.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=2026112801"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=2026112801">
-  <script src="assets/js/main.js?v=2026112801" defer></script>
-  <script type="module" src="assets/js/scene.js?v=2026112801"></script>
+  <script src="assets/js/theme.js?v=2026112818"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=2026112818">
+  <script src="assets/js/main.js?v=2026112818" defer></script>
+  <script type="module" src="assets/js/scene.js?v=2026112818"></script>
 </head>
 <body data-page="research">
   <div data-include="header"></div>
@@ -22,15 +22,15 @@
       <canvas class="scene-canvas" data-scene="page" data-anim="waves" aria-hidden="true"></canvas>
       <div class="box">
         <span class="eyebrow">Research</span>
-        <h1 class="page-title">Intelligence<br>for the physical world</h1>
-        <p class="page-lead">We build learning systems that reason like scientists and engineers: grounded in principles, honest about uncertainty, and useful for designing real things.</p>
+        <h1 class="page-title">AI for Science<br>and Engineering</h1>
+        <p class="page-lead">Five connected directions, one goal: AI that understands the physical world and helps us simulate, predict and design, in aerospace, healthcare, energy and manufacturing.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container split reveal">
         <span class="eyebrow">Overview</span>
-        <p class="lede">Simulation has transformed engineering, but it is slow, and data alone is rarely enough. <span class="muted">Our work sits in between: models that combine the structure of physics with the flexibility of learning, and use both to explore designs no one has tried.</span></p>
+        <p class="lede">Physics-based simulation is accurate but slow, and data alone is rarely enough. <span class="muted">We build AI that combines the two, from physics-informed networks to foundation models and agents. We apply it to metamaterials and morphing wings, jet-engine health, vibration control, the human body, and the 3D-printed parts we design, build and test.</span></p>
       </div>
     </section>
 
@@ -38,59 +38,78 @@
       <div class="container">
 
         <article class="theme reveal" id="laws">
-          <span class="theme-num">01 / 04</span>
+          <span class="theme-num">01 / 05</span>
           <div>
-            <h2>Learning with the laws of nature</h2>
-            <p class="body-lg">Conventional networks learn only from examples. We train models on observations and on the equations that govern a system, so their predictions respect conservation, symmetry and boundary behaviour, even where measurements are sparse, noisy or missing entirely.</p>
+            <h2>Physics-informed neural networks</h2>
+            <p class="body-lg">We train neural networks on the equations that govern a structure as well as on data, so their predictions respect equilibrium and boundary conditions even when measurements are sparse. Our work ranges from one-dimensional solid mechanics to the vibration of beams and plates, and reaches beyond mechanics to biomedical systems.</p>
             <ul>
-              <li>How can known physics regularise learning in data-poor regimes?</li>
-              <li>How do we train such models robustly on stiff, multi-scale problems?</li>
-              <li>Can we recover hidden parameters and laws from partial observations?</li>
+              <li>PINNs for bars, beams and plates in computational structural mechanics</li>
+              <li>Mesh-free and weak-form formulations for vibration and eigenvalue problems</li>
+              <li>How activation functions and optimisers affect accuracy and training</li>
+              <li>Applications beyond mechanics, such as glucose–insulin dynamics in type 1 diabetes</li>
             </ul>
           </div>
           <div class="theme-visual icon" data-icon="physics"></div>
         </article>
 
         <article class="theme reveal" id="solutions">
-          <span class="theme-num">02 / 04</span>
+          <span class="theme-num">02 / 05</span>
           <div>
-            <h2>Learning entire solution spaces</h2>
-            <p class="body-lg">Instead of solving one problem at a time, we learn mappings between functions. Our models take a geometry, a load or an initial state and return the full physical response, independent of resolution and many orders of magnitude faster than traditional solvers.</p>
+            <h2>Data-driven surrogates</h2>
+            <p class="body-lg">Many design questions need thousands of simulations. We build machine-learning surrogates that predict the response of structures and materials in milliseconds, and probabilistic models that also say how confident they are.</p>
             <ul>
-              <li>Architectures that generalise across shapes, meshes and boundary conditions</li>
-              <li>Reliable surrogates for real-time prediction and control</li>
-              <li>Quantifying when, and how much, a learned solver can be trusted</li>
+              <li>Machine-learning prediction of the mechanical behaviour of auxetic structures</li>
+              <li>Probabilistic machine learning for aircraft engine prognostics (NASA C-MAPSS)</li>
+              <li>Fast surrogates that drive optimisation and design-space exploration</li>
             </ul>
           </div>
           <div class="theme-visual icon" data-icon="operator"></div>
         </article>
 
         <article class="theme reveal" id="matter">
-          <span class="theme-num">03 / 04</span>
+          <span class="theme-num">03 / 05</span>
           <div>
-            <h2>Architected matter</h2>
-            <p class="body-lg">Some of the most surprising materials owe their behaviour to geometry, not chemistry. These structures widen when stretched, absorb impact, or reconfigure on demand. We model, understand and engineer these lattices, and use learning to navigate their huge design spaces.</p>
+            <h2>Auxetic metamaterials</h2>
+            <p class="body-lg">Auxetic materials get wider when stretched, thanks to their geometry rather than their chemistry. We design, simulate and test re-entrant, S-shaped and double-arrow lattices, and put them to work where ordinary materials fall short.</p>
             <ul>
-              <li>Mechanics of lattice and cellular structures under large deformation</li>
-              <li>Data-driven discovery of geometries with target properties</li>
-              <li>Applications in protection, biomedical devices and lightweight structures</li>
+              <li>Impact and ballistic protection, and crash-absorbing auxetic-filled sections</li>
+              <li>Piezoelectric auxetic devices for energy harvesting</li>
+              <li>Auxetic cores for morphing airfoils and aerospace structures</li>
+              <li>Auxetic scaffolds for biomedical uses such as wound healing</li>
             </ul>
           </div>
           <div class="theme-visual icon" data-icon="lattice"></div>
         </article>
 
         <article class="theme reveal" id="discovery">
-          <span class="theme-num">04 / 04</span>
+          <span class="theme-num">04 / 05</span>
           <div>
-            <h2>Intelligent design loops</h2>
-            <p class="body-lg">Prediction is only half the story. We connect simulation, learning and fabrication in closed loops for inverse design, uncertainty-aware optimisation and data-efficient experimentation, so that computation leads directly to things worth building and testing.</p>
+            <h2>AI-driven inverse design</h2>
+            <p class="body-lg">We start from the behaviour we want and work back to the structure that delivers it. We combine generative design, neural optimisation and classical methods, then 3D print and test the results.</p>
             <ul>
-              <li>Inverse design from desired behaviour back to structure</li>
-              <li>Combining high- and low-fidelity data efficiently</li>
-              <li>Open tools and benchmarks for scientific machine learning</li>
+              <li>Generative design of lightweight drone chassis for precision agriculture</li>
+              <li>Neural optimisation machines and AI frameworks for metamaterial design</li>
+              <li>Smart trailing-edge flaps and morphing wings for rotorcraft and aircraft</li>
+              <li>Active vibration control, from helicopter rotors to hand-tremor suppression</li>
+              <li>Multi-objective optimisation of 3D-printed composites (RSM, TOPSIS)</li>
             </ul>
           </div>
           <div class="theme-visual icon" data-icon="loop"></div>
+        </article>
+
+        <article class="theme reveal" id="agents">
+          <span class="theme-num">05 / 05</span>
+          <div>
+            <h2>Foundation models, LLMs &amp; AI agents</h2>
+            <p class="body-lg">Foundation models are changing how science and engineering get done. We adapt large language models and build AI agents that understand engineering knowledge, use simulation and optimisation tools, and help researchers move from a question to a tested design faster.</p>
+            <ul>
+              <li>Domain-adapted LLMs for scientific and engineering knowledge</li>
+              <li>AI agents that set up, run and interpret simulations and optimisation studies</li>
+              <li>Retrieval-augmented assistants over papers, standards and lab data</li>
+              <li>Foundation and generative models as engines for inverse design</li>
+            </ul>
+          </div>
+          <div class="theme-visual icon" data-icon="agents"></div>
         </article>
 
       </div>
@@ -104,7 +123,7 @@
             <h2 class="mt-s">Have a problem<br>worth solving?</h2>
           </div>
           <div class="stack">
-            <p class="body-lg" style="color:var(--ink)">We partner with academic groups, industry and national labs on challenging problems in science and engineering.</p>
+            <p class="body-lg" style="color:var(--ink)">We already work with ISRO, industry partners and universities in India and Europe. If you have a hard problem in science or engineering where AI could help, we would like to hear about it.</p>
             <div class="actions">
               <a class="btn" href="contact.html">Start a conversation <span data-arrow></span></a>
               <a class="btn btn--ghost" href="publications.html">See publications</a>

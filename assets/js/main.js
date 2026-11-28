@@ -10,8 +10,11 @@
   /* ---------- Site config: edit these ---------- */
   const SITE = {
     name: "AIMS Research Lab",
-    email: "aims.lab@university.edu",          // TODO: replace with the lab email
-    address: ["[Department Name]", "[University Name]", "[City, Country]"],
+    email: "aims.research.sci.lab@gmail.com",
+    address: [
+      "#517-K, School of Interdisciplinary Design and Innovation, SIDI",
+      "Indian Institute of Information Technology, Design and Manufacturing, IIITDM Kancheepuram, Chennai",
+    ],
     links: [
       { label: "Google Scholar", href: "#" },  // TODO: add real profile URLs
       { label: "GitHub", href: "#" },
@@ -66,6 +69,15 @@
         }
       return `<svg viewBox="0 0 100 100" ${S}>${p}</svg>`;
     })(),
+    // Foundation model at the centre, agents/tools around it, plus a chat bubble
+    agents:
+      `<svg viewBox="0 0 100 100" ${S}>` +
+      `<path d="M50 38c1.6 6.4 5.6 10.4 12 12-6.4 1.6-10.4 5.6-12 12-1.6-6.4-5.6-10.4-12-12 6.4-1.6 10.4-5.6 12-12Z"/>` +
+      `<circle cx="50" cy="50" r="22" stroke-dasharray="3 5"/>` +
+      `<rect x="76" y="18" width="16" height="16" rx="3"/><rect x="76" y="66" width="16" height="16" rx="3"/><rect x="8" y="66" width="16" height="16" rx="3"/>` +
+      `<path d="M66 36l10-6M66 64l10 6M34 64l-10 6" stroke-opacity=".5"/>` +
+      `<path d="M8 12h30a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H20l-7 6v-6H8a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4Z"/>` +
+      `<circle cx="15" cy="23" r="1.6" fill="currentColor"/><circle cx="23" cy="23" r="1.6" fill="currentColor"/><circle cx="31" cy="23" r="1.6" fill="currentColor"/></svg>`,
     // Camera (photo placeholder)
     camera:
       `<svg viewBox="0 0 100 100" ${S}><path d="M14 32h16l6-9h28l6 9h16v45H14Z"/>` +
@@ -137,6 +149,16 @@
     if (!el.textContent.trim()) el.textContent = SITE.email;
   });
   document.body.id = document.body.id || "top";
+
+  // "Copy email" buttons
+  document.querySelectorAll("[data-copy-email]").forEach((btn) => {
+    const label = btn.textContent;
+    btn.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(SITE.email); btn.textContent = "Copied ✓"; }
+      catch (e) { btn.textContent = SITE.email; }
+      setTimeout(() => (btn.textContent = label), 2000);
+    });
+  });
 
   /* ---------- Profile link icons (People page) ----------
      Links are written as plain text ("Email", "LinkedIn", ...) in the HTML;
