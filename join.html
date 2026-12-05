@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=2026112705"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=2026112705">
-  <script src="assets/js/main.js?v=2026112705" defer></script>
-  <script type="module" src="assets/js/scene.js?v=2026112705"></script>
+  <script src="assets/js/theme.js?v=2026112837"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=2026112837">
+  <script src="assets/js/main.js?v=2026112837" defer></script>
+  <script type="module" src="assets/js/scene.js?v=2026112837"></script>
 </head>
 <body data-page="join">
   <div data-include="header"></div>
@@ -23,11 +23,16 @@
       <div class="box">
         <span class="eyebrow">Join us</span>
         <h1 class="page-title">Build the future<br>with us</h1>
-        <p class="page-lead">We're always looking for people who enjoy hard problems at the meeting point of learning, physics and engineering.</p>
+        <p class="page-lead">We're always looking for people who enjoy hard problems where AI meets science and engineering.</p>
+        <nav class="jump" aria-label="On this page">
+          <a href="#positions">Positions</a>
+          <a href="#apply">How to apply</a>
+          <a href="#questions">Questions</a>
+        </nav>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="positions">
       <div class="container">
         <div class="section-head reveal">
           <div>
@@ -39,21 +44,98 @@
           <article class="position reveal">
             <span class="tag tag--live">Open</span>
             <h3>PhD researchers</h3>
-            <p>Fully funded doctoral positions for students with a strong background in engineering, physics, mathematics or computer science.</p>
-            <a class="btn" href="#" data-email>Apply <span data-arrow></span></a>
+            <p>Doctoral research at SIDI, IIITDM Kancheepuram on physics-informed learning, auxetic metamaterials, AI-driven design, or LLMs and AI agents for engineering. Open to students from engineering, physics, mathematics or computer science.</p>
+            <dl class="position-meta">
+              <div><dt>Who</dt><dd>Graduates in engineering, physics, mathematics or computer science</dd></div>
+              <div><dt>When</dt><dd>Follows IIITDM Kancheepuram's admission cycle</dd></div>
+            </dl>
+            <a class="arrow-link position-go" href="#apply">How to apply <span data-arrow></span></a>
           </article>
           <article class="position reveal">
             <span class="tag">Rolling</span>
             <h3>Postdoctoral fellows</h3>
-            <p>Independent researchers who want to lead projects, mentor students and shape new research directions with us.</p>
-            <a class="btn" href="#" data-email>Enquire <span data-arrow></span></a>
+            <p>Researchers who want to lead projects in AI for Science and Engineering, mentor students and shape new directions with us.</p>
+            <dl class="position-meta">
+              <div><dt>Who</dt><dd>PhD holders, or those about to submit their thesis</dd></div>
+              <div><dt>When</dt><dd>Any time, reviewed on a rolling basis</dd></div>
+            </dl>
+            <a class="arrow-link position-go" href="#apply">How to apply <span data-arrow></span></a>
           </article>
           <article class="position reveal">
             <span class="tag">Rolling</span>
             <h3>Interns &amp; projects</h3>
-            <p>Master's and undergraduate students looking for thesis projects, summer research or a first taste of research.</p>
-            <a class="btn" href="#" data-email>Get in touch <span data-arrow></span></a>
+            <p>Master's and undergraduate students looking for thesis or summer projects in PINNs, finite element simulation, generative design, LLMs and AI agents, or 3D printing.</p>
+            <dl class="position-meta">
+              <div><dt>Who</dt><dd>Undergraduate and Master's students</dd></div>
+              <div><dt>When</dt><dd>Any time, for summer, semester or thesis projects</dd></div>
+            </dl>
+            <a class="arrow-link position-go" href="#apply">How to apply <span data-arrow></span></a>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="apply">
+      <div class="container">
+        <div class="box apply reveal">
+          <div class="apply-head">
+            <span class="eyebrow">How to apply</span>
+            <h2 class="mt-s">Just send<br>us an email.</h2>
+            <p class="body-lg">Whether you're applying or simply curious, write to the lab email. We're happy to hear from you.</p>
+            <div class="apply-actions">
+              <a class="apply-email" href="#" data-email></a>
+              <button class="btn btn--ghost copy-btn" type="button" data-copy-email>Copy email</button>
+            </div>
+          </div>
+          <div class="apply-guide">
+            <div class="guide">
+              <h3><span>01</span>Subject line</h3>
+              <p>A clear subject helps us find your email. Please use:</p>
+              <ul class="subjects">
+                <li><code>Prospective PhD Student – Your Name (Year)</code></li>
+                <li><code>Prospective Postdoctoral Fellow – Your Name (Year)</code></li>
+                <li><code>Prospective Research/Student Intern – Your Name (Year)</code></li>
+              </ul>
+              <p class="guide-note">Example: <code>Prospective PhD Student – Vishal Singh (2027)</code>, where 2027 is the year you'd like to start.</p>
+            </div>
+            <div class="guide">
+              <h3><span>02</span>What to include</h3>
+              <ul>
+                <li>A few lines about yourself and what you're studying or working on.</li>
+                <li>What interests you about our work.</li>
+                <li>Any projects or skills you'd like to share.</li>
+                <li>Roughly when you'd like to start.</li>
+              </ul>
+            </div>
+            <div class="guide">
+              <h3><span>03</span>Attachments</h3>
+              <ul>
+                <li>Your CV.</li>
+                <li>Your latest transcript or mark sheet.</li>
+                <li>Anything else you'd like us to see, such as code, papers or a portfolio.</li>
+              </ul>
+            </div>
+            <div class="guide">
+              <h3><span>04</span>Good to know</h3>
+              <ul>
+                <li>Your email doesn't need to be perfect. Just tell us what excites you.</li>
+                <li>If you haven't heard back in a few weeks, a gentle reminder is always fine.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="next reveal">
+          <span class="eyebrow">What happens next</span>
+          <ol class="next-steps">
+            <li><span>01</span><div><h3>You write to us</h3><p>One email to the lab address, with your CV and latest transcript.</p></div></li>
+            <li><span>02</span><div><h3>We read it</h3><p>Every message is read. We reply when there's a good fit with current projects.</p></div></li>
+            <li><span>03</span><div><h3>We talk</h3><p>A short conversation about your interests and possible projects.</p></div></li>
+          </ol>
         </div>
       </div>
     </section>
@@ -62,10 +144,10 @@
       <div class="container split">
         <div class="reveal"><span class="eyebrow">What we look for</span></div>
         <div class="stack reveal">
-          <p class="lede">Curiosity over credentials. <span class="muted">We value people who ask good questions, write clean code, think carefully about physics, and enjoy working with others.</span></p>
+          <p class="lede">Curiosity over credentials. <span class="muted">We value people who ask good questions, write clean code, think carefully about mechanics, and enjoy working with others.</span></p>
           <div class="steps mt-m">
-            <div class="step"><div class="step-num">01</div><h3>Foundations</h3><p>Solid grounding in maths, mechanics or numerical methods.</p></div>
-            <div class="step"><div class="step-num">02</div><h3>Craft</h3><p>Comfort with Python and a modern deep learning framework.</p></div>
+            <div class="step"><div class="step-num">01</div><h3>Foundations</h3><p>Solid grounding in maths, solid mechanics or numerical methods.</p></div>
+            <div class="step"><div class="step-num">02</div><h3>Craft</h3><p>Comfort with Python and a deep learning framework; finite element tools are a plus.</p></div>
             <div class="step"><div class="step-num">03</div><h3>Drive</h3><p>Ownership, persistence and an open, collaborative mindset.</p></div>
           </div>
         </div>
@@ -73,24 +155,20 @@
     </section>
 
     <section class="section">
-      <div class="container split">
-        <div class="reveal"><span class="eyebrow">How to apply</span></div>
+      <div class="container split" id="questions">
+        <div class="reveal"><span class="eyebrow">Questions</span></div>
         <div class="faq reveal">
           <details open>
-            <summary>What should I send?</summary>
-            <p>Email a short note on why you're interested in the lab, your CV, transcripts, and links to any code, papers or projects. Put the position in the subject line, e.g. "PhD application: [Your Name]".</p>
-          </details>
-          <details>
             <summary>Do I need prior machine learning experience?</summary>
             <p>Not necessarily. Strong fundamentals in engineering, physics or mathematics, and a willingness to learn, matter more than any specific tool.</p>
           </details>
           <details>
             <summary>When are applications reviewed?</summary>
-            <p>PhD admissions follow [University Name]'s admission cycle. Postdoc and internship enquiries are reviewed on a rolling basis.</p>
+            <p>PhD admissions follow IIITDM Kancheepuram's admission cycle. Postdoc and internship enquiries are reviewed on a rolling basis.</p>
           </details>
           <details>
             <summary>I didn't hear back. What now?</summary>
-            <p>We read every message, but volume can be high. If your profile is a match for a current opening, we'll be in touch within a few weeks.</p>
+            <p>We read every message, but volume can be high. If your profile matches a current opening, we'll be in touch within a few weeks. A gentle reminder after a few weeks is always fine.</p>
           </details>
         </div>
       </div>

@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Publications · AIMS Research Lab</title>
-  <meta name="description" content="Papers, preprints and software from AIMS Research Lab.">
+  <meta name="description" content="Publications from AIMS Research Lab on physics-informed neural networks, auxetic metamaterials, smart structures and AI-driven design.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=2026112705"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=2026112705">
-  <script src="assets/js/main.js?v=2026112705" defer></script>
-  <script type="module" src="assets/js/scene.js?v=2026112705"></script>
+  <script src="assets/js/theme.js?v=2026112837"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=2026112837">
+  <script src="assets/js/main.js?v=2026112837" defer></script>
+  <script type="module" src="assets/js/scene.js?v=2026112837"></script>
 </head>
 <body data-page="publications">
   <div data-include="header"></div>
@@ -22,84 +22,414 @@
       <canvas class="scene-canvas" data-scene="page" data-anim="layers" aria-hidden="true"></canvas>
       <div class="box">
         <span class="eyebrow">Publications</span>
-        <h1 class="page-title">Papers &amp; code</h1>
-        <p class="page-lead">Peer-reviewed articles, conference papers and preprints, with code and data released openly wherever we can.</p>
+        <h1 class="page-title">Papers &amp;<br>preprints</h1>
+        <p class="page-lead">Journal articles, conference papers, book chapters and preprints on AI for Science and Engineering: physics-informed learning, auxetic metamaterials, smart structures, prognostics, healthcare and AI-driven design.</p>
       </div>
     </section>
 
     <!--
       HOW TO EDIT
-      - Each paper is an <li class="row pub" data-type="journal|conference|preprint">.
-      - Wrap lab members' names in <strong> to highlight them.
+      - Each paper is an <li class="row pub" data-type="journal|conference|chapter|preprint|other">.
+      - The list was compiled from the PI's Google Scholar profile (November 2026); duplicates were merged.
       - Group papers under a year: <h2 class="pub-year"> followed by its <ul class="rows">.
     -->
     <section class="section">
       <div class="container">
+        <p class="body-lg reveal" style="margin-bottom:28px">For a complete and up-to-date list, see the <a href="https://scholar.google.com/citations?user=FQIuiJoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a>.</p>
+
         <div class="filters reveal" data-filters role="group" aria-label="Filter publications">
           <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
           <button class="filter" type="button" data-filter="journal" aria-pressed="false">Journal</button>
           <button class="filter" type="button" data-filter="conference" aria-pressed="false">Conference</button>
+          <button class="filter" type="button" data-filter="chapter" aria-pressed="false">Book chapter</button>
           <button class="filter" type="button" data-filter="preprint" aria-pressed="false">Preprint</button>
         </div>
 
         <h2 class="pub-year reveal">2026</h2>
-        <ul class="rows reveal">
-          <li class="row pub" data-type="journal">
-            <span class="row-date">Journal</span>
-            <div>
-              <p class="row-title">[Publication title]</p>
-              <p class="authors"><strong>A. Author</strong>, B. Coauthor, <strong>F. Lastname</strong></p>
-              <p class="venue">[Journal name], vol. X, 2026</p>
-            </div>
-            <div class="links socials"><a href="#">PDF</a><a href="#">Code</a><a href="#">BibTeX</a></div>
-          </li>
+        <ul class="rows rows--graph reveal">
           <li class="row pub" data-type="preprint">
             <span class="row-date">Preprint</span>
             <div>
-              <p class="row-title">[Publication title]</p>
-              <p class="authors"><strong>A. Author</strong>, <strong>F. Lastname</strong></p>
-              <p class="venue">arXiv:XXXX.XXXXX, 2026</p>
+              <p class="row-title"><a href="https://doi.org/10.2139/ssrn.7649064" target="_blank" rel="noopener">Weak-form PIELM for differential eigenvalue problems: a frozen-basis variational framework and structural comparison with strong-form Eig-PIELM</a></p>
+              <p class="authors">KK Mishra, R Mallick, D Harursampath</p>
+              <p class="venue">SSRN preprint, 2026</p>
             </div>
-            <div class="links socials"><a href="#">arXiv</a><a href="#">Code</a></div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:iH-uZ7U-co4C" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="journal">
+            <span class="row-date">Journal</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1177/08927057261471579" target="_blank" rel="noopener">FDM process parameter optimization for mechanical performance of PLA/PLA-CF sandwich composites</a></p>
+              <p class="authors">V Chouhan, RK Raj Singh, R Mallick, D Mudgal</p>
+              <p class="venue">Journal of Thermoplastic Composite Materials, 2026</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:RHpTSmoSYBkC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="journal">
+            <span class="row-date">Journal</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1002/pssb.70237" target="_blank" rel="noopener">Machine learning-based prediction of mechanical behavior for S-shaped auxetic structure</a></p>
+              <p class="authors">K Gupta, K Meena, R Mallick, S Singamneni</p>
+              <p class="venue">physica status solidi (b) 263 (5), e70237, 2026</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:_Qo2XoVZTnwC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="journal">
+            <span class="row-date">Journal</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1177/00219983261444595" target="_blank" rel="noopener">Multi-objective optimization of 3D-printed PLA–carbon fiber composites using a hybrid RSM–TOPSIS framework</a></p>
+              <p class="authors">V Chouhan, RK Raj Singh, R Mallick, D Mudgal</p>
+              <p class="venue">Journal of Composite Materials, 2026</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:e5wmG9Sq2KIC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:HDshCWvjkbEC" target="_blank" rel="noopener">Numerical investigation into the behavior of auxetic structure filled steel hat sections under axial loading</a></p>
+              <p class="authors">N Malik, R Mallick, A Deb, M Somani, B Haorongbam, et al.</p>
+              <p class="venue">4th International Conference on Industry 4.0 and Advanced Manufacturing (I-4AM 2026), IISc Bengaluru</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:HDshCWvjkbEC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:R3hNpaxXUhUC" target="_blank" rel="noopener">An artificial intelligence-based design framework of optimal auxetic metamaterial structures</a></p>
+              <p class="authors">V Singh, N Malik, B Haorongbam, D Harursampath, et al.</p>
+              <p class="venue">4th International Conference on Industry 4.0 and Advanced Manufacturing (I-4AM 2026), IISc Bengaluru</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:R3hNpaxXUhUC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:TQgYirikUcIC" target="_blank" rel="noopener">Design and development of piezoelectric auxetic energy harvesting devices for engineering applications</a></p>
+              <p class="authors">N Malik, V Singh, A Sharma, R Mallick, B Haorongbam, et al.</p>
+              <p class="venue">4th International Conference on Industry 4.0 and Advanced Manufacturing (I-4AM 2026), IISc Bengaluru</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:TQgYirikUcIC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:mB3voiENLucC" target="_blank" rel="noopener">Integrating Indian Sign Language via smart glasses for inclusive Industry 4.0</a></p>
+              <p class="authors">N Kantheti, N Thallapally, S Ponnada, S Shah, et al.</p>
+              <p class="venue">4th International Conference on Industry 4.0 and Advanced Manufacturing (I-4AM 2026), IISc Bengaluru</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:mB3voiENLucC" target="_blank" rel="noopener">Scholar</a></div>
           </li>
         </ul>
 
         <h2 class="pub-year reveal">2025</h2>
-        <ul class="rows reveal">
-          <li class="row pub" data-type="conference">
-            <span class="row-date">Conference</span>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="preprint">
+            <span class="row-date">Preprint</span>
             <div>
-              <p class="row-title">[Publication title]</p>
-              <p class="authors"><strong>A. Author</strong>, C. Collaborator, <strong>F. Lastname</strong></p>
-              <p class="venue">[Conference name], 2025</p>
+              <p class="row-title"><a href="https://doi.org/10.21203/rs.3.rs-7924648/v1" target="_blank" rel="noopener">Neural optimization machine for analytical function optimization: application to auxetic metamaterial design</a></p>
+              <p class="authors">V Singh, R Mallick, D Harursampath, S Dhawan, A Sharma, A Bhushan</p>
+              <p class="venue">Research Square preprint, 2025</p>
             </div>
-            <div class="links socials"><a href="#">PDF</a><a href="#">Poster</a></div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:hFOr9nPyWt4C" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="preprint">
+            <span class="row-date">Preprint</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.21203/rs.3.rs-7088470/v1" target="_blank" rel="noopener">A mesh-free physics-informed neural network based on Rayleigh quotient for structural frequency analysis of beams and plates</a></p>
+              <p class="authors">KK Mishra, R Mallick, DK Harursampath</p>
+              <p class="venue">Research Square preprint, 2025</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:-f6ydRqryjwC" target="_blank" rel="noopener">Scholar</a></div>
           </li>
           <li class="row pub" data-type="journal">
             <span class="row-date">Journal</span>
             <div>
-              <p class="row-title">[Publication title]</p>
-              <p class="authors"><strong>F. Lastname</strong>, D. Collaborator</p>
-              <p class="venue">[Journal name], 2025</p>
+              <p class="row-title"><a href="https://doi.org/10.1016/j.jcomc.2025.100618" target="_blank" rel="noopener">Comparison of ballistic performance of Dyneema®, hardened tool steel &amp; alumina composite for low and medium velocity impact: a numerical approach</a></p>
+              <p class="authors">H Navangul, K Kumar, D Jebaseelan, A Bhushan, D Thirunavukkarasu, et al.</p>
+              <p class="venue">Composites Part C: Open Access 17, 100618, 2025</p>
             </div>
-            <div class="links socials"><a href="#">PDF</a><a href="#">Data</a></div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:ZeXyd9-uunAC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:Wp0gIr-vW9MC" target="_blank" rel="noopener">Physics-informed neural network for modelling the glucose-insulin system in type 1 diabetes</a></p>
+              <p class="authors">V Singh, R Mallick, S Saxena, D Harursampath, KK Mishra, R Munusamy, et al.</p>
+              <p class="venue">ECCOMAS Thematic Conference on AI (AICOMAS 2025), Paris</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:Wp0gIr-vW9MC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="journal">
+            <span class="row-date">Journal</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.69644/ivk-2025-sia-0017" target="_blank" rel="noopener">Optimising the design of auxetic core airfoil for wing morphing applications</a></p>
+              <p class="authors">A Whan, H Singh, N Malik, A Balayan, S Dwivedi, A Sharma, M Sahni, et al.</p>
+              <p class="venue">Structural Integrity and Life 25 (Special Issue A), S17–S24, 2025</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:9ZlFYXVOiuMC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="chapter">
+            <span class="row-date">Book chapter</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1007/978-981-97-6176-0_8" target="_blank" rel="noopener">Optimizing quadcopter chassis through generative design: a novel approach</a></p>
+              <p class="authors">U Sharma, V Singh, B Haorongbam, A Sharma, R Mallick</p>
+              <p class="venue">Industry 4.0 and Advanced Manufacturing, Vol. 2 (Proceedings of I-4AM 2024), pp. 85–94, 2025</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:7PzlFSSx8tAC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="chapter">
+            <span class="row-date">Book chapter</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1007/978-981-97-6176-0_6" target="_blank" rel="noopener">Data-driven aircraft engine prognostics using probabilistic machine learning on NASA C-MAPSS dataset: an Industry 4.0 standpoint</a></p>
+              <p class="authors">V Singh, R Mallick, D Harursampath, B Haorongbam, H Kaur</p>
+              <p class="venue">Industry 4.0 and Advanced Manufacturing, Vol. 2 (Proceedings of I-4AM 2024), pp. 61–71, 2025</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:QIV2ME_5wuYC" target="_blank" rel="noopener">Scholar</a></div>
           </li>
         </ul>
 
         <h2 class="pub-year reveal">2024</h2>
-        <ul class="rows reveal">
+        <ul class="rows rows--graph reveal">
           <li class="row pub" data-type="journal">
             <span class="row-date">Journal</span>
             <div>
-              <p class="row-title">[Publication title]</p>
-              <p class="authors"><strong>F. Lastname</strong>, E. Collaborator</p>
-              <p class="venue">[Journal name], 2024</p>
+              <p class="row-title"><a href="https://doi.org/10.3390/modelling5040080" target="_blank" rel="noopener">Physics-informed neural network for solving a one-dimensional solid mechanics problem</a></p>
+              <p class="authors">V Singh, D Harursampath, S Dhawan, M Sahni, S Saxena, R Mallick</p>
+              <p class="venue">Modelling 5 (4), 1532–1549, 2024</p>
             </div>
-            <div class="links socials"><a href="#">PDF</a></div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:M3ejUd6NZC8C" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="journal">
+            <span class="row-date">Journal</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.3390/machines12030187" target="_blank" rel="noopener">Optimal design of quadcopter chassis using generative design and lightweight materials to advance precision agriculture</a></p>
+              <p class="authors">A Balayan, R Mallick, S Dwivedi, S Saxena, B Haorongbam, A Sharma</p>
+              <p class="venue">Machines 12 (3), 187, 2024</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:8k81kl-MbHgC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1007/978-981-96-1449-3_46" target="_blank" rel="noopener">Optimizing re-entrant honeycomb auxetic unit cell structure for superior mechanical properties for practical applications</a></p>
+              <p class="authors">A Balayan, S Dwivedi, N Malik, AS Whan, R Mallick, P Kumar, et al.</p>
+              <p class="venue">International Conference on Mathematical Modeling, Computational Intelligence Techniques and Renewable Energy, 2024</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:IWHjjKOFINEC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:KlAtU1dfN6UC" target="_blank" rel="noopener">Optimizing the design of auxetic core airfoil for wing morphing applications</a></p>
+              <p class="authors">AS Whan, H Singh, N Malik, R Mallick, A Sharma, M Sahni</p>
+              <p class="venue">4th International Conference on Mathematical Modeling, Computational Intelligence Techniques and Renewable Energy, 2024</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:KlAtU1dfN6UC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1007/978-981-96-1449-3_48" target="_blank" rel="noopener">Comprehensive analysis of damping conditions using PINNs with different activation functions and optimizers</a></p>
+              <p class="authors">P Sahay, KK Mishra, A Verma, R Mallick, D Harursampath, M Sahni</p>
+              <p class="venue">4th International Conference on Mathematical Modeling, Computational Intelligence Techniques and Renewable Energy, 2024</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:kNdYIx-mwKoC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:ULOm3_A8WrAC" target="_blank" rel="noopener">Physics-informed neural networks with application in computational structural mechanics</a></p>
+              <p class="authors">A Verma, R Mallick, D Harursampath, P Sahay, KK Mishra</p>
+              <p class="venue">International Conference on Scientific Computing and Machine Learning (SCML 2024)</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:ULOm3_A8WrAC" target="_blank" rel="noopener">Scholar</a></div>
           </li>
         </ul>
 
-        <p class="body-lg mt-l reveal">For a complete and up-to-date list, see the <a href="https://scholar.google.com/citations?user=FQIuiJoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a>.</p>
+        <h2 class="pub-year reveal">2023</h2>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1145/3610419.3610457" target="_blank" rel="noopener">Scientific Python (SciPy) based simulation and control of underactuated robotic system</a></p>
+              <p class="authors">HS Mavi, R Mallick, A Singla</p>
+              <p class="venue">Proceedings of the 6th International Conference on Advances in Robotics (AIR 2023)</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:MXK_kJrjxJIC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1007/978-981-99-0236-1_36" target="_blank" rel="noopener">Vibration suppression of hand tremor using active vibration strategy: a numerical study</a></p>
+              <p class="authors">A Sharma, R Mallick</p>
+              <p class="venue">Robotics, Control and Computer Vision: Select Proceedings of ICRCCV 2022, 2023</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:UebtZRa9Y70C" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+        </ul>
+
+        <h2 class="pub-year reveal">2022</h2>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:4TOpqqG69KYC" target="_blank" rel="noopener">Auxetic metamaterial structure based morphing airfoil</a></p>
+              <p class="authors">N Malik, R Mallick, D Harursampath</p>
+              <p class="venue">ASME India AM 3D Aero 2022, Bengaluru</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:4TOpqqG69KYC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+        </ul>
+
+        <h2 class="pub-year reveal">2019</h2>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:mVmsd5A6BfQC" target="_blank" rel="noopener">Engine agnostic machine learning model framework for sulphidation corrosion in jet engine</a></p>
+              <p class="authors">R Mallick, S King</p>
+              <p class="venue">Rolls-Royce Engineering Conference, Bangalore, 2019</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:mVmsd5A6BfQC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+        </ul>
+
+        <h2 class="pub-year reveal">2018</h2>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="chapter">
+            <span class="row-date">Book chapter</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.4018/978-1-5225-4766-2.ch019" target="_blank" rel="noopener">Robust design of helicopter rotor flaps using bat algorithm</a></p>
+              <p class="authors">R Mallick, R Ganguli</p>
+              <p class="venue">Handbook of Research on Predictive Modeling and Optimization Methods in Science and Engineering, IGI Global, 2018</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:Tyk-4Ss8FVUC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="other">
+            <span class="row-date">Paper</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener">Design and development of piezoelectric stack actuated trailing edge flap for helicopter vibration reduction</a></p>
+              <p class="authors">R Mallick</p>
+              <p class="venue">2018</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+        </ul>
+
+        <h2 class="pub-year reveal">2017</h2>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="journal">
+            <span class="row-date">Journal</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1088/1361-665x/aa6631" target="_blank" rel="noopener">Optimal design of a smart post-buckled beam actuator using bat algorithm: simulations and experiments</a></p>
+              <p class="authors">R Mallick, R Ganguli, R Kumar</p>
+              <p class="venue">Smart Materials and Structures 26 (5), 055014, 2017</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:IjCSPb-OGe4C" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+        </ul>
+
+        <h2 class="pub-year reveal">2016</h2>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="journal">
+            <span class="row-date">Journal</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.61653/joast.v68i3.2016.336" target="_blank" rel="noopener">Optimal sizing of trailing edge flaps for helicopter vibration reduction: a response surface approach</a></p>
+              <p class="authors">R Mallick, R Ganguli</p>
+              <p class="venue">Journal of Aerospace Sciences and Technologies, 204–217, 2016</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:0EnyYjriUFMC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+        </ul>
+
+        <h2 class="pub-year reveal">2015</h2>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="journal">
+            <span class="row-date">Journal</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1080/0305215x.2014.958734" target="_blank" rel="noopener">Robust design of multiple trailing edge flaps for helicopter vibration reduction: a multi-objective bat algorithm approach</a></p>
+              <p class="authors">R Mallick, R Ganguli, MS Bhat</p>
+              <p class="venue">Engineering Optimization 47 (9), 1243–1263, 2015</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:UeHWp8X0CEIC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.4050/sm_2015_arf-52" target="_blank" rel="noopener">Optimal design of a smart post-buckled beam actuator using bat intelligence for helicopter trailing edge flap actuation</a></p>
+              <p class="authors">R Mallick, R Ganguli</p>
+              <p class="venue">4th Asian-Australian Rotorcraft Forum, 2015</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:r0BpntZqJG4C" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.4050/sm_2015_arf-50" target="_blank" rel="noopener">Robust design of small-scale unmanned helicopter main rotor</a></p>
+              <p class="authors">DR Abhiram, R Mallick, R Ganguli, D Harursampath</p>
+              <p class="venue">4th Asian-Australian Rotorcraft Forum, 2015</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:4JMBOYKVnBMC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+        </ul>
+
+        <h2 class="pub-year reveal">2014</h2>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="journal">
+            <span class="row-date">Journal</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1007/s00707-014-1215-0" target="_blank" rel="noopener">A feasibility study of a post-buckled beam for actuating helicopter trailing edge flap</a></p>
+              <p class="authors">R Mallick, R Ganguli, MS Bhat</p>
+              <p class="venue">Acta Mechanica 225 (10), 2783–2787, 2014</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:9yKSN-GCB0IC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="journal">
+            <span class="row-date">Journal</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.1177/0954410013478254" target="_blank" rel="noopener">An experimental and numerical study of piezoceramic actuator hysteresis in helicopter active vibration control</a></p>
+              <p class="authors">R Mallick, R Ganguli, MS Bhat</p>
+              <p class="venue">Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering, 2014</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+        </ul>
+
+        <h2 class="pub-year reveal">2013</h2>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="other">
+            <span class="row-date">Paper</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:2osOgNQ5qMEC" target="_blank" rel="noopener">Design and fabrication of a post-buckled amplification mechanism to actuate trailing edge flaps for helicopter vibration reduction</a></p>
+              <p class="authors">R Mallick, R Ganguli, MS Bhat</p>
+              <p class="venue">2013</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:2osOgNQ5qMEC" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+          <li class="row pub" data-type="other">
+            <span class="row-date">Paper</span>
+            <div>
+              <p class="row-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener">Robust design of trailing edge flap with orthogonal array inspired response surface for helicopter vibration reduction</a></p>
+              <p class="authors">R Mallick, R Ganguli, MS Bhat</p>
+              <p class="venue">2013</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+        </ul>
+
+        <h2 class="pub-year reveal">2012</h2>
+        <ul class="rows rows--graph reveal">
+          <li class="row pub" data-type="conference">
+            <span class="row-date">Conference</span>
+            <div>
+              <p class="row-title"><a href="https://doi.org/10.4050/sm_2012_arf-30" target="_blank" rel="noopener">Parametric study of single and dual trailing edge flaps for helicopter vibration reduction</a></p>
+              <p class="authors">R Mallick, R Ganguli, MS Bhat</p>
+              <p class="venue">1st Asian Australian Rotorcraft Forum and Exhibition, 2012</p>
+            </div>
+            <div class="links socials"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=FQIuiJoAAAAJ&amp;citation_for_view=FQIuiJoAAAAJ:j3f4tGmQtD8C" target="_blank" rel="noopener">Scholar</a></div>
+          </li>
+        </ul>
+
       </div>
     </section>
   </main>
