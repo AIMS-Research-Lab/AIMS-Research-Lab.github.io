@@ -119,14 +119,50 @@
       </div>`;
   }
 
+  // A small feed-forward neural network: nodes per layer, all-to-all edges
+  // between neighbouring layers, signal pulses travelling along a subset of
+  // edges and an activation wave that sweeps from the input to the output layer.
+  function neuralNet(layers, W, H) {
+    const pad = 14, xs = layers.map((_, i) => pad + (i * (W - 2 * pad)) / (layers.length - 1));
+    const pos = layers.map((n, i) => Array.from({ length: n }, (_, j) => [xs[i], H / 2 + (j - (n - 1) / 2) * Math.min(26, (H - 2 * pad) / Math.max(n - 1, 1))]));
+    let edges = "", pulses = "", nodes = "", k = 0;
+    for (let i = 0; i < pos.length - 1; i++)
+      pos[i].forEach(([x1, y1]) => pos[i + 1].forEach(([x2, y2]) => {
+        const d = `M${x1.toFixed(1)} ${y1.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}`;
+        edges += d;
+        if (k++ % 3 === 0) pulses += `<path class="nn-pulse" pathLength="100" style="animation-delay:${(i * 0.55 + (k % 7) * 0.13).toFixed(2)}s" d="${d}"/>`;
+      }));
+    pos.forEach((layer, i) => layer.forEach(([x, y]) => {
+      nodes += `<circle class="nn-node" style="animation-delay:${(i * 0.55).toFixed(2)}s" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.2"/>`;
+    }));
+    return `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path class="nn-edge" d="${edges}"/>${pulses}${nodes}</svg>`;
+  }
+
+  // A slowly travelling, amplitude-modulated signal drawn above the footer
+  // (two coupled modes, like a beating vibration). Drawn over two periods so
+  // it can scroll seamlessly.
+  const WAVE = (function () {
+    const path = (phase, amp) => {
+      let d = "";
+      for (let x = 0; x <= 2400; x += 8) {
+        const env = 0.55 + 0.45 * Math.cos((2 * Math.PI * x) / 1200 + phase);
+        const y = 30 + amp * env * (Math.sin((2 * Math.PI * x) / 150 + phase) + 0.35 * Math.sin((2 * Math.PI * x) / 50));
+        d += (x ? "L" : "M") + x + " " + y.toFixed(1);
+      }
+      return d;
+    };
+    return `<svg viewBox="0 0 1200 60" preserveAspectRatio="none"><g class="fw-a"><path d="${path(0, 16)}"/></g><g class="fw-b"><path d="${path(Math.PI / 2, 10)}"/></g></svg>`;
+  })();
+
   function footerHTML() {
     const nav = NAV.map((n) => `<li><a href="${n.href}">${n.label}</a></li>`).join("");
     const ext = SITE.links.map((l) => `<li><a href="${l.href}" target="_blank" rel="noopener">${l.label}</a></li>`).join("");
     return `
       <footer class="site-footer">
+        <div class="footer-wave" aria-hidden="true">${WAVE}</div>
         <div class="container">
           <div class="footer-top">
-            <div class="footer-word">AIMS<br>Research Lab</div>
+            <div class="footer-brand"><div class="footer-word">AIMS<br>Research Lab</div><div class="nn-deco footer-nn">${neuralNet([3, 5, 5, 4, 2], 300, 140)}</div></div>
             <div class="footer-col"><h4>Explore</h4><ul>${nav}</ul></div>
             <div class="footer-col footer-visit"><h4>Visit</h4><ul>${SITE.address.map((a) => `<li>${a}</li>`).join("")}</ul></div>
             <div class="footer-col"><h4>Connect</h4><ul><li><a href="mailto:${SITE.email}">${SITE.email}</a></li>${ext}</ul></div>
@@ -148,6 +184,19 @@
     if (!el.textContent.trim()) el.textContent = SITE.email;
   });
   document.body.id = document.body.id || "top";
+
+  /* ---------- Reading progress, drawn like a training progress bar ---------- */
+  const progress = document.createElement("div");
+  progress.className = "progress";
+  progress.setAttribute("aria-hidden", "true");
+  document.body.appendChild(progress);
+  const setProgress = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.transform = `scaleX(${max > 0 ? Math.min(window.scrollY / max, 1) : 0})`;
+  };
+  setProgress();
+  window.addEventListener("scroll", setProgress, { passive: true });
+  window.addEventListener("resize", setProgress);
 
   // "Copy email" buttons
   document.querySelectorAll("[data-copy-email]").forEach((btn) => {
@@ -357,41 +406,52 @@
   }
 
   /* ---------- PI panel art ----------
-     A re-entrant (auxetic) honeycomb blended into the panel background. Its rib
-     angle slowly cycles, so the lattice widens and grows taller at the same
-     time: the negative Poisson's ratio behind much of the PI's work. */
+     A re-entrant (auxetic) honeycomb under cyclic uniaxial tension, blended into
+     the panel background. The inclined ribs rotate from θ0 to θ1, so the cell
+     gets wider AND taller at the same time. A faint dashed copy shows the
+     undeformed (reference) lattice. Unit-cell size: W = 2·l·cosθ, H = 2·(h + l·sinθ). */
   const piPanel = document.querySelector("[data-pi-art]");
   if (piPanel) {
     const bg = document.createElement("div");
     bg.className = "pi-bg";
     bg.setAttribute("aria-hidden", "true");
-    bg.innerHTML = `<svg viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMax slice"><path class="pl-rib"/><path class="pl-node"/></svg>`;
+    bg.innerHTML =
+      `<svg viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMax slice">` +
+      `<defs><linearGradient id="pl-grad" gradientUnits="userSpaceOnUse" x1="500" y1="800" x2="1200" y2="250">` +
+      `<stop offset="0" style="stop-color:var(--accent-a)"/><stop offset="1" style="stop-color:var(--accent-b)"/></linearGradient></defs>` +
+      `<path class="pl-ref"/><path class="pl-rib"/><path class="pl-node"/></svg>`;
     piPanel.prepend(bg);
-    const rib = bg.querySelector(".pl-rib"), node = bg.querySelector(".pl-node");
-    const L = 46, Hr = 54, AX = 1200, AY = 800; // rib lengths; lattice is anchored at the bottom-right corner
-    const draw = (theta) => {
-      const c = Math.cos(theta), s = Math.sin(theta), W = 2 * L * c, H = 2 * (Hr + L * s);
+    const rib = bg.querySelector(".pl-rib"), node = bg.querySelector(".pl-node"), ref = bg.querySelector(".pl-ref");
+    const L = 46, Hr = 54, AX = 1200, AY = 800; // inclined rib l, vertical rib h; anchored at the bottom-right corner
+    const cell = (th) => [2 * L * Math.cos(th), 2 * (Hr + L * Math.sin(th))];
+    const geometry = (th) => {
+      const s = Math.sin(th), [W, H] = cell(th);
       let d = "", n = "";
       for (let j = 0; j < Math.ceil(AY / H) + 1; j++)
         for (let i = 0; i < Math.ceil(AX / W) + 2; i++) {
-          const x = AX - i * W, y = AY - j * H; // build upward and leftward from the corner
+          const x = AX - i * W, y = AY - j * H;
           const y1 = y - Hr, y2 = y1 - L * s, y3 = y2 - Hr, y4 = y3 - L * s;
           d += `M${f1(x)} ${f1(y)}V${f1(y1)}L${f1(x - W / 2)} ${f1(y2)}V${f1(y3)}L${f1(x)} ${f1(y4)}` +
                `M${f1(x)} ${f1(y1)}L${f1(x + W / 2)} ${f1(y2)}M${f1(x - W / 2)} ${f1(y3)}L${f1(x - W)} ${f1(y4)}`;
-          n += `M${f1(x)} ${f1(y1)}h0M${f1(x - W / 2)} ${f1(y3)}h0`;
+          n += `M${f1(x)} ${f1(y1)}h0M${f1(x - W / 2)} ${f1(y3)}h0M${f1(x - W / 2)} ${f1(y2)}h0M${f1(x)} ${f1(y4)}h0`;
         }
+      return [d, n];
+    };
+    const A0 = (-24 * Math.PI) / 180, A1 = (-8 * Math.PI) / 180;
+    ref.setAttribute("d", geometry(A0)[0]);
+    const draw = (th) => {
+      const [d, n] = geometry(th);
       rib.setAttribute("d", d);
       node.setAttribute("d", n);
     };
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const A0 = (-24 * Math.PI) / 180, A1 = (-8 * Math.PI) / 180;
     let running = false, raf = 0, t0 = performance.now();
     const tick = (now) => {
-      const k = 0.5 - 0.5 * Math.cos(((now - t0) / 9000) * Math.PI * 2); // 9 s breathing cycle
+      const k = 0.5 - 0.5 * Math.cos(((now - t0) / 9000) * Math.PI * 2); // 9 s load–unload cycle
       draw(A0 + (A1 - A0) * k);
       raf = running ? requestAnimationFrame(tick) : 0;
     };
-    draw(A0);
+    draw(reduced ? (A0 + A1) / 2 : A0);
     if (!reduced && "IntersectionObserver" in window)
       new IntersectionObserver(([e]) => {
         running = e.isIntersecting;
