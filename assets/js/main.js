@@ -168,7 +168,7 @@
             <div class="footer-col"><h4>Connect</h4><ul><li><a href="mailto:${SITE.email}">${SITE.email}</a></li>${ext}</ul></div>
           </div>
           <div class="footer-bottom">
-            <span>© ${new Date().getFullYear()} ${SITE.name}</span>
+            <span>© ${new Date().getFullYear()} ${SITE.name} · SIDI · IIITDM Kancheepuram, Chennai</span>
             <a href="#top">Back to top ↑</a>
           </div>
         </div>
