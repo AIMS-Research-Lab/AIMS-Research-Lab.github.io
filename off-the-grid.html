@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=2026121402"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=2026121402">
-  <script src="assets/js/main.js?v=2026121402" defer></script>
-  <script type="module" src="assets/js/scene.js?v=2026121402"></script>
+  <script src="assets/js/theme.js?v=2026121605"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=2026121605">
+  <script src="assets/js/main.js?v=2026121605" defer></script>
+  <script type="module" src="assets/js/scene.js?v=2026121605"></script>
 </head>
 <body data-page="off-the-grid">
   <div data-include="header"></div>
@@ -29,110 +29,346 @@
 
     <!--
       HOW TO ADD A PHOTO
-      1. Put the image in assets/img/moments/ (JPG/WebP, ~1600px on the long side keeps it fast).
-      2. Copy a <figure class="moment"> block below. Inside .moment-media, replace the
-         <span class="icon" data-icon="camera"></span> placeholder with:
-           <img src="assets/img/moments/retreat-2026.jpg" alt="Short description" loading="lazy">
-         and remove the inline aspect-ratio style (the photo's own shape is used).
-      3. Set data-type to one of: events | conferences | outings | everyday
+      1. Put the image in assets/img/moments/<event-folder>/ (JPG, ~1600px on the long side keeps it fast;
+         on macOS: sips -Z 1600 -s formatOptions 78 in.jpg --out out.jpg).
+      2. Copy a <figure class="moment"> block below and point the <img> at it. Set width/height to the
+         image's pixel size so the wall doesn't jump while photos load. Write a short alt text.
+      3. Set data-type to the event it belongs to: aicomas-2025 | msml-2025 | i4am-2026 | ieee-space-2026 | outings
+         (one tag per photo, matching the folder it came from in assets/Photos/)
+         (for a new event, add a matching <button class="filter" data-filter="..."> above)
       4. Edit the title and the date/place in the figcaption.
     -->
     <section class="section section--tight">
       <div class="container">
         <div class="filters reveal" data-filters role="group" aria-label="Filter moments">
           <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter" type="button" data-filter="events" aria-pressed="false">Milestones</button>
-          <button class="filter" type="button" data-filter="conferences" aria-pressed="false">Conferences</button>
+          <button class="filter" type="button" data-filter="ieee-space-2026" aria-pressed="false">IEEE Space 2026</button>
+          <button class="filter" type="button" data-filter="i4am-2026" aria-pressed="false">I4AM 2026</button>
+          <button class="filter" type="button" data-filter="msml-2025" aria-pressed="false">MSML 2025</button>
+          <button class="filter" type="button" data-filter="aicomas-2025" aria-pressed="false">AICOMAS 2025</button>
           <button class="filter" type="button" data-filter="outings" aria-pressed="false">Outings</button>
-          <button class="filter" type="button" data-filter="everyday" aria-pressed="false">Everyday</button>
         </div>
 
         <div class="moments" data-gallery>
-          <figure class="moment reveal" data-type="events">
-            <button class="moment-media" type="button" style="aspect-ratio:4 / 5" aria-label="View: [Annual lab retreat]">
-              <span class="icon" data-icon="camera"></span>
+          <figure class="moment reveal" data-type="ieee-space-2026">
+            <button class="moment-media" type="button" aria-label="View: IEEE Space 2026 group photo">
+              <img src="assets/img/moments/ieee-space-2026/01.jpg" alt="Large group photo on stage at an event" width="1600" height="1064" loading="lazy" decoding="async">
               <span class="view">View</span>
             </button>
-            <figcaption><span class="moment-title">[Annual lab retreat]</span><span class="moment-meta">[Mon YYYY]</span></figcaption>
+            <figcaption><span class="moment-title">IEEE Space 2026 group photo</span><span class="moment-meta">Dec 2026</span></figcaption>
           </figure>
-          <figure class="moment reveal" data-type="everyday">
-            <button class="moment-media" type="button" style="aspect-ratio:4 / 3" aria-label="View: [Whiteboard session]">
-              <span class="icon" data-icon="camera"></span>
+          <figure class="moment reveal" data-type="ieee-space-2026">
+            <button class="moment-media" type="button" aria-label="View: Team photo">
+              <img src="assets/img/moments/ieee-space-2026/02.jpg" alt="Group of attendees seated and standing in front of an event backdrop" width="1600" height="1066" loading="lazy" decoding="async">
               <span class="view">View</span>
             </button>
-            <figcaption><span class="moment-title">[Whiteboard session]</span><span class="moment-meta">[Mon YYYY]</span></figcaption>
+            <figcaption><span class="moment-title">Team photo</span><span class="moment-meta">Dec 2026</span></figcaption>
           </figure>
-          <figure class="moment reveal" data-type="conferences">
-            <button class="moment-media" type="button" style="aspect-ratio:1 / 1" aria-label="View: [Poster at Conference]">
-              <span class="icon" data-icon="camera"></span>
+          <figure class="moment reveal" data-type="ieee-space-2026">
+            <button class="moment-media" type="button" aria-label="View: Explaining a prototype">
+              <img src="assets/img/moments/ieee-space-2026/03.jpg" alt="Lab member presenting a prototype in front of research posters" width="1600" height="1436" loading="lazy" decoding="async">
               <span class="view">View</span>
             </button>
-            <figcaption><span class="moment-title">[Poster at Conference]</span><span class="moment-meta">[City]</span></figcaption>
+            <figcaption><span class="moment-title">Explaining a prototype</span><span class="moment-meta">Dec 2026</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="ieee-space-2026">
+            <button class="moment-media" type="button" aria-label="View: Panel discussion">
+              <img src="assets/img/moments/ieee-space-2026/04.jpg" alt="Panel of speakers on stage, captured from a livestream" width="1600" height="727" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Panel discussion</span><span class="moment-meta">Dec 2026</span></figcaption>
+          </figure>
+
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: Presenting at I4AM 2026">
+              <img src="assets/img/moments/i4am-2026-bengaluru/01.jpg" alt="Speaker presenting slides at the I4AM 2026 conference" width="1600" height="1068" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Presenting at I4AM 2026</span><span class="moment-meta">Jan 2026 · Bengaluru</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: Recognition on stage">
+              <img src="assets/img/moments/i4am-2026-bengaluru/02.jpg" alt="Lab member receiving a memento on stage at I4AM 2026" width="1600" height="1068" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Recognition on stage</span><span class="moment-meta">Jan 2026 · Bengaluru</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: At the podium">
+              <img src="assets/img/moments/i4am-2026-bengaluru/04.jpg" alt="Speaker at the podium during I4AM 2026" width="1600" height="1068" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">At the podium</span><span class="moment-meta">Jan 2026 · Bengaluru</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: A memento from the organisers">
+              <img src="assets/img/moments/i4am-2026-bengaluru/06.jpg" alt="Memento handed over in front of the I4AM 2026 screen" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">A memento from the organisers</span><span class="moment-meta">Jan 2026 · Bengaluru</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: The main auditorium">
+              <img src="assets/img/moments/i4am-2026-bengaluru/05.jpg" alt="Wide view of the auditorium during an I4AM 2026 session" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">The main auditorium</span><span class="moment-meta">Jan 2026 · Bengaluru</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: Conference group photo">
+              <img src="assets/img/moments/i4am-2026-bengaluru/08.jpg" alt="Group of attendees in front of the I4AM 2026 banner at night" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Conference group photo</span><span class="moment-meta">Jan 2026 · Bengaluru</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: Evening on campus">
+              <img src="assets/img/moments/i4am-2026-bengaluru/03.jpg" alt="Attendees gathered around a statue on the IISc campus at dusk" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Evening on campus</span><span class="moment-meta">Jan 2026 · IISc</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: Welcome to I4AM 2026">
+              <img src="assets/img/moments/i4am-2026-bengaluru/07.jpg" alt="I4AM 2026 banner outside the venue at night" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Welcome to I4AM 2026</span><span class="moment-meta">Jan 2026 · IISc</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: Badge collected">
+              <img src="assets/img/moments/i4am-2026-bengaluru/09.jpg" alt="Conference badge for I4AM 2026 held up on a garden path" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Badge collected</span><span class="moment-meta">Jan 2026 · IISc</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: IISc main building">
+              <img src="assets/img/moments/i4am-2026-bengaluru/10.jpg" alt="The IISc main building lit up at night" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">IISc main building</span><span class="moment-meta">Jan 2026 · Bengaluru</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="msml-2025">
+            <button class="moment-media" type="button" aria-label="View: Poster session at MSML 2025">
+              <img src="assets/img/moments/msml-2025-italy/06.jpg" alt="Lab member standing beside their poster at MSML 2025" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Poster session at MSML 2025</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="msml-2025">
+            <button class="moment-media" type="button" aria-label="View: Our poster, P011">
+              <img src="assets/img/moments/msml-2025-italy/05.jpg" alt="Research poster P011 on display at MSML 2025" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Our poster, P011</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="msml-2025">
+            <button class="moment-media" type="button" aria-label="View: Arriving at MSML 2025">
+              <img src="assets/img/moments/msml-2025-italy/04.jpg" alt="Lab member next to the MSML 2025 Naples banner" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Arriving at MSML 2025</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="msml-2025">
+            <button class="moment-media" type="button" aria-label="View: The conference hall">
+              <img src="assets/img/moments/msml-2025-italy/03.jpg" alt="Ornate conference hall with red seats and a coffered ceiling" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">The conference hall</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="msml-2025">
+            <button class="moment-media" type="button" aria-label="View: Castel dell&#x27;Ovo">
+              <img src="assets/img/moments/msml-2025-italy/02.jpg" alt="Castel dell&#x27;Ovo seen across the bay of Naples" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Castel dell&#x27;Ovo</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="msml-2025">
+            <button class="moment-media" type="button" aria-label="View: Sunset on the seafront">
+              <img src="assets/img/moments/msml-2025-italy/01.jpg" alt="Sunset over the Naples seafront promenade" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Sunset on the seafront</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: At AICOMAS 2025">
+              <img src="assets/img/moments/aicomas-2025-paris/07.jpg" alt="Lab member next to the DTE and AICOMAS 2025 sponsor banner" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">At AICOMAS 2025</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Meeting colleagues">
+              <img src="assets/img/moments/aicomas-2025-paris/06.jpg" alt="Three attendees in front of the AICOMAS 2025 banner" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Meeting colleagues</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Between sessions">
+              <img src="assets/img/moments/aicomas-2025-paris/14.jpg" alt="Two attendees in a corridor at the conference venue" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Between sessions</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Conference dinner">
+              <img src="assets/img/moments/aicomas-2025-paris/08.jpg" alt="Selfie with colleagues at a dinner table by the Seine" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Conference dinner</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Dinner with friends">
+              <img src="assets/img/moments/aicomas-2025-paris/05.jpg" alt="Group selfie at a restaurant in Paris" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Dinner with friends</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: The Louvre at night">
+              <img src="assets/img/moments/aicomas-2025-paris/01.jpg" alt="Lab member in front of the illuminated Louvre pyramid" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">The Louvre at night</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Louvre pyramid">
+              <img src="assets/img/moments/aicomas-2025-paris/02.jpg" alt="Lab member at the Louvre pyramid at night" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Louvre pyramid</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Palais du Louvre">
+              <img src="assets/img/moments/aicomas-2025-paris/03.jpg" alt="Lab member in front of the lit facade of the Louvre" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Palais du Louvre</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Along the Seine">
+              <img src="assets/img/moments/aicomas-2025-paris/04.jpg" alt="Lab member by the Seine at night with a bridge behind" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Along the Seine</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Bateaux Mouches">
+              <img src="assets/img/moments/aicomas-2025-paris/11.jpg" alt="Lab member at the Bateaux Mouches pier at night" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Bateaux Mouches</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Eiffel Tower from the river">
+              <img src="assets/img/moments/aicomas-2025-paris/09.jpg" alt="The lit Eiffel Tower seen from a boat on the Seine" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Eiffel Tower from the river</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Seine cruise">
+              <img src="assets/img/moments/aicomas-2025-paris/10.jpg" alt="Lab member on a Seine cruise with the Eiffel Tower behind" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Seine cruise</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Eiffel Tower">
+              <img src="assets/img/moments/aicomas-2025-paris/12.jpg" alt="The Eiffel Tower glowing gold through bare branches" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Eiffel Tower</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Tour Eiffel by night">
+              <img src="assets/img/moments/aicomas-2025-paris/13.jpg" alt="The Eiffel Tower lit up against the night sky" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Tour Eiffel by night</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Under the tower">
+              <img src="assets/img/moments/aicomas-2025-paris/22.jpg" alt="Selfie of two lab members beneath the Eiffel Tower" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Under the tower</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Champs-Élysées">
+              <img src="assets/img/moments/aicomas-2025-paris/21.jpg" alt="Lab member on the Champs-Élysées with the Arc de Triomphe behind" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Champs-Élysées</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: A day at Disneyland Paris">
+              <img src="assets/img/moments/aicomas-2025-paris/15.jpg" alt="Two lab members at the Disneyland Paris entrance" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">A day at Disneyland Paris</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Park stroll">
+              <img src="assets/img/moments/aicomas-2025-paris/16.jpg" alt="Lab member in the gardens at Disneyland Paris" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Park stroll</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Avengers Campus">
+              <img src="assets/img/moments/aicomas-2025-paris/17.jpg" alt="Lab member at the Avengers Campus sign" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Avengers Campus</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Avengers Campus">
+              <img src="assets/img/moments/aicomas-2025-paris/18.jpg" alt="Lab member at the Avengers Campus sign" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Avengers Campus</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Suiting up">
+              <img src="assets/img/moments/aicomas-2025-paris/19.jpg" alt="Lab member in front of a giant armoured suit display" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Suiting up</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="aicomas-2025">
+            <button class="moment-media" type="button" aria-label="View: Ratatouille ride">
+              <img src="assets/img/moments/aicomas-2025-paris/20.jpg" alt="Lab member outside the Ratatouille attraction" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Ratatouille ride</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
+          </figure>
+
+          <figure class="moment reveal" data-type="outings">
+            <button class="moment-media" type="button" aria-label="View: Team selfie">
+              <img src="assets/img/moments/outings/01.jpg" alt="Selfie of five lab members in front of a green wall" width="1600" height="721" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Team selfie</span><span class="moment-meta">2026</span></figcaption>
           </figure>
           <figure class="moment reveal" data-type="outings">
-            <button class="moment-media" type="button" style="aspect-ratio:3 / 4" aria-label="View: [Hike to the hills]">
-              <span class="icon" data-icon="camera"></span>
+            <button class="moment-media" type="button" aria-label="View: A temple visit">
+              <img src="assets/img/moments/outings/02.jpg" alt="Lab member with folded hands in front of a temple gopuram" width="728" height="971" loading="lazy" decoding="async">
               <span class="view">View</span>
             </button>
-            <figcaption><span class="moment-title">[Hike to the hills]</span><span class="moment-meta">[Mon YYYY]</span></figcaption>
-          </figure>
-          <figure class="moment reveal" data-type="events">
-            <button class="moment-media" type="button" style="aspect-ratio:4 / 3" aria-label="View: [Thesis defence celebration]">
-              <span class="icon" data-icon="camera"></span>
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">[Thesis defence celebration]</span><span class="moment-meta">[Mon YYYY]</span></figcaption>
-          </figure>
-          <figure class="moment reveal" data-type="everyday">
-            <button class="moment-media" type="button" style="aspect-ratio:3 / 4" aria-label="View: [Late night in the lab]">
-              <span class="icon" data-icon="camera"></span>
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">[Late night in the lab]</span><span class="moment-meta">[Mon YYYY]</span></figcaption>
+            <figcaption><span class="moment-title">A temple visit</span><span class="moment-meta">Dec 2026</span></figcaption>
           </figure>
           <figure class="moment reveal" data-type="outings">
-            <button class="moment-media" type="button" style="aspect-ratio:16 / 10" aria-label="View: [Team dinner]">
-              <span class="icon" data-icon="camera"></span>
+            <button class="moment-media" type="button" aria-label="View: Lunch together">
+              <img src="assets/img/moments/outings/03.jpg" alt="Lab members sharing a meal at a long table" width="1600" height="615" loading="lazy" decoding="async">
               <span class="view">View</span>
             </button>
-            <figcaption><span class="moment-title">[Team dinner]</span><span class="moment-meta">[Mon YYYY]</span></figcaption>
-          </figure>
-          <figure class="moment reveal" data-type="conferences">
-            <button class="moment-media" type="button" style="aspect-ratio:4 / 5" aria-label="View: [Invited talk]">
-              <span class="icon" data-icon="camera"></span>
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">[Invited talk]</span><span class="moment-meta">[City]</span></figcaption>
-          </figure>
-          <figure class="moment reveal" data-type="everyday">
-            <button class="moment-media" type="button" style="aspect-ratio:1 / 1" aria-label="View: [First prototype off the printer]">
-              <span class="icon" data-icon="camera"></span>
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">[First prototype off the printer]</span><span class="moment-meta">[Mon YYYY]</span></figcaption>
-          </figure>
-          <figure class="moment reveal" data-type="events">
-            <button class="moment-media" type="button" style="aspect-ratio:3 / 4" aria-label="View: [Welcoming new members]">
-              <span class="icon" data-icon="camera"></span>
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">[Welcoming new members]</span><span class="moment-meta">[Mon YYYY]</span></figcaption>
-          </figure>
-          <figure class="moment reveal" data-type="outings">
-            <button class="moment-media" type="button" style="aspect-ratio:4 / 3" aria-label="View: [Weekend trip]">
-              <span class="icon" data-icon="camera"></span>
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">[Weekend trip]</span><span class="moment-meta">[Mon YYYY]</span></figcaption>
-          </figure>
-          <figure class="moment reveal" data-type="conferences">
-            <button class="moment-media" type="button" style="aspect-ratio:3 / 2" aria-label="View: [Workshop group photo]">
-              <span class="icon" data-icon="camera"></span>
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">[Workshop group photo]</span><span class="moment-meta">[City]</span></figcaption>
+            <figcaption><span class="moment-title">Lunch together</span><span class="moment-meta">Dec 2026</span></figcaption>
           </figure>
         </div>
+        <p class="moments-empty" data-gallery-empty hidden>No photos here yet.</p>
       </div>
     </section>
 

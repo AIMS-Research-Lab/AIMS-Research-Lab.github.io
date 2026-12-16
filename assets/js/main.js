@@ -566,7 +566,9 @@
       if (!btn) return;
       const f = btn.dataset.filter;
       filterBar.querySelectorAll("[data-filter]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-      items.forEach((it) => (it.hidden = f !== "all" && it.dataset.type !== f));
+      items.forEach((it) => (it.hidden = f !== "all" && !it.dataset.type.split(" ").includes(f)));
+      const empty = document.querySelector("[data-gallery-empty]");
+      if (empty) empty.hidden = !!document.querySelector("[data-gallery] .moment:not([hidden])");
       // hide year headings with no visible entries
       years.forEach((y) => {
         const list = y.nextElementSibling;
