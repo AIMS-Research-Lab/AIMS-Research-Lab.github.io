@@ -37,6 +37,8 @@
          (one tag per photo, matching the folder it came from in assets/Photos/)
          (for a new event, add a matching <button class="filter" data-filter="..."> above)
       4. Edit the title and the date/place in the figcaption.
+      5. Each event opens with a <header class="moments-group" data-type="..."> heading; for a new event, copy one
+         and place it just before that event's first photo.
     -->
     <section class="section section--tight">
       <div class="container">
@@ -50,6 +52,11 @@
         </div>
 
         <div class="moments" data-gallery>
+          <header class="moments-group reveal" data-type="ieee-space-2026">
+            <p class="eyebrow">July 2026</p>
+            <h2 class="moments-group-title">IEEE SPACE 2026, Bengaluru</h2>
+            <p class="moments-group-text">The IEEE Space, Aerospace and Defence Conference, hosted by the IEEE AESS Bangalore Chapter. Lab members joined researchers, engineers and industry partners working on space and defence technology.</p>
+          </header>
           <figure class="moment reveal" data-type="ieee-space-2026">
             <button class="moment-media" type="button" aria-label="View: IEEE Space 2026 group photo">
               <img src="assets/img/moments/ieee-space-2026/01.jpg" alt="Large group photo on stage at an event" width="1600" height="1064" loading="lazy" decoding="async">
@@ -79,6 +86,18 @@
             <figcaption><span class="moment-title">Panel discussion</span><span class="moment-meta">Dec 2026</span></figcaption>
           </figure>
 
+          <header class="moments-group reveal" data-type="i4am-2026">
+            <p class="eyebrow">January 2026</p>
+            <h2 class="moments-group-title">I4AM 2026, IISc Bengaluru</h2>
+            <p class="moments-group-text">The lab presented its research at the Indian Institute of Science.</p>
+          </header>
+          <figure class="moment reveal" data-type="i4am-2026">
+            <button class="moment-media" type="button" aria-label="View: Welcome to I4AM 2026">
+              <img src="assets/img/moments/i4am-2026-bengaluru/07.jpg" alt="I4AM 2026 banner outside the venue at night" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title">Welcome to I4AM 2026</span><span class="moment-meta">Jan 2026 · IISc</span></figcaption>
+          </figure>
           <figure class="moment reveal" data-type="i4am-2026">
             <button class="moment-media" type="button" aria-label="View: Presenting at I4AM 2026">
               <img src="assets/img/moments/i4am-2026-bengaluru/01.jpg" alt="Speaker presenting slides at the I4AM 2026 conference" width="1600" height="1068" loading="lazy" decoding="async">
@@ -129,13 +148,6 @@
             <figcaption><span class="moment-title">Evening on campus</span><span class="moment-meta">Jan 2026 · IISc</span></figcaption>
           </figure>
           <figure class="moment reveal" data-type="i4am-2026">
-            <button class="moment-media" type="button" aria-label="View: Welcome to I4AM 2026">
-              <img src="assets/img/moments/i4am-2026-bengaluru/07.jpg" alt="I4AM 2026 banner outside the venue at night" width="1600" height="1200" loading="lazy" decoding="async">
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">Welcome to I4AM 2026</span><span class="moment-meta">Jan 2026 · IISc</span></figcaption>
-          </figure>
-          <figure class="moment reveal" data-type="i4am-2026">
             <button class="moment-media" type="button" aria-label="View: Badge collected">
               <img src="assets/img/moments/i4am-2026-bengaluru/09.jpg" alt="Conference badge for I4AM 2026 held up on a garden path" width="1200" height="1600" loading="lazy" decoding="async">
               <span class="view">View</span>
@@ -149,33 +161,17 @@
             </button>
             <figcaption><span class="moment-title">IISc main building</span><span class="moment-meta">Jan 2026 · Bengaluru</span></figcaption>
           </figure>
-          <figure class="moment reveal" data-type="msml-2025">
-            <button class="moment-media" type="button" aria-label="View: Poster session at MSML 2025">
-              <img src="assets/img/moments/msml-2025-italy/06.jpg" alt="Lab member standing beside their poster at MSML 2025" width="1200" height="1600" loading="lazy" decoding="async">
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">Poster session at MSML 2025</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
-          </figure>
-          <figure class="moment reveal" data-type="msml-2025">
-            <button class="moment-media" type="button" aria-label="View: Our poster, P011">
-              <img src="assets/img/moments/msml-2025-italy/05.jpg" alt="Research poster P011 on display at MSML 2025" width="1600" height="1200" loading="lazy" decoding="async">
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">Our poster, P011</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
-          </figure>
+          <header class="moments-group reveal" data-type="msml-2025">
+            <p class="eyebrow">August 2025</p>
+            <h2 class="moments-group-title">MSML 2025, Naples</h2>
+            <p class="moments-group-text">Mathematical and Scientific Machine Learning at the University of Naples. We presented poster P011 on a neural network approach to optimising auxetic structures, and found time for the city between sessions.</p>
+          </header>
           <figure class="moment reveal" data-type="msml-2025">
             <button class="moment-media" type="button" aria-label="View: Arriving at MSML 2025">
               <img src="assets/img/moments/msml-2025-italy/04.jpg" alt="Lab member next to the MSML 2025 Naples banner" width="1200" height="1600" loading="lazy" decoding="async">
               <span class="view">View</span>
             </button>
             <figcaption><span class="moment-title">Arriving at MSML 2025</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
-          </figure>
-          <figure class="moment reveal" data-type="msml-2025">
-            <button class="moment-media" type="button" aria-label="View: The conference hall">
-              <img src="assets/img/moments/msml-2025-italy/03.jpg" alt="Ornate conference hall with red seats and a coffered ceiling" width="1600" height="1200" loading="lazy" decoding="async">
-              <span class="view">View</span>
-            </button>
-            <figcaption><span class="moment-title">The conference hall</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
           </figure>
           <figure class="moment reveal" data-type="msml-2025">
             <button class="moment-media" type="button" aria-label="View: Castel dell&#x27;Ovo">
@@ -185,12 +181,38 @@
             <figcaption><span class="moment-title">Castel dell&#x27;Ovo</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
           </figure>
           <figure class="moment reveal" data-type="msml-2025">
+            <button class="moment-media" type="button" aria-label="View: The MSML 2025 conference hall during the lunch break">
+              <img src="assets/img/moments/msml-2025-italy/03.jpg" alt="Empty conference hall with rows of red seats, marble walls and a carved wooden coffered ceiling, the screen showing a lunch break notice" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title moment-title--wrap">The MSML 2025 conference hall during the lunch break</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="msml-2025">
+            <button class="moment-media" type="button" aria-label="View: Our poster P011, Neural Network Approach for Optimizing Auxetic Structures in Advanced Engineering Applications">
+              <img src="assets/img/moments/msml-2025-italy/05.jpg" alt="Poster P011, Neural Network Approach for Optimizing Auxetic Structures in Advanced Engineering Applications, on display at MSML 2025" width="1600" height="1200" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title moment-title--wrap">Our poster P011: <em>Neural Network Approach for Optimizing Auxetic Structures in Advanced Engineering Applications</em></span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="msml-2025">
+            <button class="moment-media" type="button" aria-label="View: Vishal Singh presenting the AIMS Lab poster at MSML 2025">
+              <img src="assets/img/moments/msml-2025-italy/06.jpg" alt="Vishal Singh standing beside the AIMS Lab poster at MSML 2025" width="1200" height="1600" loading="lazy" decoding="async">
+              <span class="view">View</span>
+            </button>
+            <figcaption><span class="moment-title moment-title--wrap">Vishal Singh presenting the AIMS Lab poster at MSML 2025</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
+          </figure>
+          <figure class="moment reveal" data-type="msml-2025">
             <button class="moment-media" type="button" aria-label="View: Sunset on the seafront">
               <img src="assets/img/moments/msml-2025-italy/01.jpg" alt="Sunset over the Naples seafront promenade" width="1200" height="1600" loading="lazy" decoding="async">
               <span class="view">View</span>
             </button>
             <figcaption><span class="moment-title">Sunset on the seafront</span><span class="moment-meta">Aug 2025 · Naples</span></figcaption>
           </figure>
+          <header class="moments-group reveal" data-type="aicomas-2025">
+            <p class="eyebrow">February 2025</p>
+            <h2 class="moments-group-title">AICOMAS 2025, Paris</h2>
+            <p class="moments-group-text">The ECCOMAS Thematic Conference on AI, where we presented a physics-informed neural network for the glucose–insulin system in type 1 diabetes. Evenings were for Paris.</p>
+          </header>
           <figure class="moment reveal" data-type="aicomas-2025">
             <button class="moment-media" type="button" aria-label="View: At AICOMAS 2025">
               <img src="assets/img/moments/aicomas-2025-paris/07.jpg" alt="Lab member next to the DTE and AICOMAS 2025 sponsor banner" width="1200" height="1600" loading="lazy" decoding="async">
@@ -346,26 +368,31 @@
             <figcaption><span class="moment-title">Ratatouille ride</span><span class="moment-meta">Feb 2025 · Paris</span></figcaption>
           </figure>
 
+          <header class="moments-group reveal" data-type="outings">
+            <p class="eyebrow">Chennai and beyond</p>
+            <h2 class="moments-group-title">Outings</h2>
+            <p class="moments-group-text">Team dinners, get-togethers and trips: the lab away from conferences and deadlines.</p>
+          </header>
           <figure class="moment reveal" data-type="outings">
-            <button class="moment-media" type="button" aria-label="View: Team selfie">
-              <img src="assets/img/moments/outings/01.jpg" alt="Selfie of five lab members in front of a green wall" width="1600" height="721" loading="lazy" decoding="async">
+            <button class="moment-media" type="button" aria-label="View: Team dinner at Bhatinda Xpress">
+              <img src="assets/img/moments/outings/01.jpg" alt="Selfie of five lab members in front of the Bhatinda Xpress sign on a green wall" width="1600" height="721" loading="lazy" decoding="async">
               <span class="view">View</span>
             </button>
-            <figcaption><span class="moment-title">Team selfie</span><span class="moment-meta">2026</span></figcaption>
+            <figcaption><span class="moment-title">Team dinner at Bhatinda Xpress</span><span class="moment-meta">11 Jul 2026 · Chennai</span></figcaption>
           </figure>
           <figure class="moment reveal" data-type="outings">
-            <button class="moment-media" type="button" aria-label="View: A temple visit">
-              <img src="assets/img/moments/outings/02.jpg" alt="Lab member with folded hands in front of a temple gopuram" width="728" height="971" loading="lazy" decoding="async">
+            <button class="moment-media" type="button" aria-label="View: Vivek Shukla at Sri Venkateswara Swamy Temple, Tirumala">
+              <img src="assets/img/moments/outings/02.jpg" alt="Vivek Shukla with folded hands in front of the Sri Venkateswara Swamy Temple gopuram at Tirumala" width="728" height="971" loading="lazy" decoding="async">
               <span class="view">View</span>
             </button>
-            <figcaption><span class="moment-title">A temple visit</span><span class="moment-meta">Dec 2026</span></figcaption>
+            <figcaption><span class="moment-title moment-title--wrap">Vivek Shukla at Sri Venkateswara Swamy Temple, Tirumala Tirupati Devasthanam <span class="moment-title-alt" lang="te">శ్రీ వెంకటేశ్వర స్వామీ దేవస్థానం</span></span><span class="moment-meta">02 Nov 2025 · Tirumala</span></figcaption>
           </figure>
           <figure class="moment reveal" data-type="outings">
-            <button class="moment-media" type="button" aria-label="View: Lunch together">
-              <img src="assets/img/moments/outings/03.jpg" alt="Lab members sharing a meal at a long table" width="1600" height="615" loading="lazy" decoding="async">
+            <button class="moment-media" type="button" aria-label="View: A get-together with Prof. Rajnish Mallick and friends from the lab">
+              <img src="assets/img/moments/outings/03.jpg" alt="Prof. Rajnish Mallick and lab members around a restaurant table" width="1600" height="615" loading="lazy" decoding="async">
               <span class="view">View</span>
             </button>
-            <figcaption><span class="moment-title">Lunch together</span><span class="moment-meta">Dec 2026</span></figcaption>
+            <figcaption><span class="moment-title moment-title--wrap">A get-together with Prof. Rajnish Mallick and friends from the lab</span><span class="moment-meta">Dec 2026</span></figcaption>
           </figure>
         </div>
         <p class="moments-empty" data-gallery-empty hidden>No photos here yet.</p>
